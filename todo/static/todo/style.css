@@ -1,0 +1,108 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s;
+}
+
+.auth-container, .todo-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h2, h1 {
+    text-align: center;
+}
+
+input, textarea, button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+/* Todo list cards */
+.task-card {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-card.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.logout-btn {
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #ff4b5c;
+    color: white;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: #181a1b;
+    color: white;
+}
+
+body.dark-mode .auth-container,
+body.dark-mode .todo-container {
+    background-color: #242526;
+    color: white;
+}
+
+body.dark-mode input, 
+body.dark-mode textarea {
+    background-color: #3a3b3c;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark-mode button {
+    background-color: #4CAF50;
+}
+
+body.dark-mode .task-card {
+    background-color: #2a2b2c;
+}
